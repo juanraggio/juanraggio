@@ -1,6 +1,6 @@
 # Juan Ignacio Raggio
 
-Analista de datos. Hace 14 años trabajo con datos: reportes, tableros y procesos que se usan todos los días para decidir. Me manejo con Excel (Power Query, Power Pivot, VBA), Power BI, SQL y Python.
+Analista de datos. Hace 17 años trabajo con datos: reportes, tableros y procesos que se usan todos los días para decidir. Me manejo con Excel (Power Query, Power Pivot, VBA), Power BI, SQL y Python.
 
 ## Proyectos
 
